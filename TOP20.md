@@ -2,7 +2,7 @@
 
 | Rank | Country | Total | Percent |
 | ---: | :------ | ----: | ------: |
-| 1 | China (CN) | 143838 | 23.32 |
+| 1 | China (CN) | 143955 | 23.33 |
 | 2 | United States of America (US) | 105195 | 17.05 |
 | 3 | Brazil (BR) | 51890 | 8.41 |
 | 4 | Singapore (SG) | 43764 | 7.09 |
@@ -13,7 +13,7 @@
 | 9 | Indonesia (ID) | 14328 | 2.32 |
 | 10 | Netherlands (NL) | 11332 | 1.84 |
 | 11 | Seychelles (SC) | 11328 | 1.84 |
-| 12 | Russian Federation (RU) | 11205 | 1.82 |
+| 12 | Russian Federation (RU) | 11206 | 1.82 |
 | 13 | India (IN) | 10393 | 1.68 |
 | 14 | Lithuania (LT) | 10392 | 1.68 |
 | 15 | Korea, Republic of (KR) | 9389 | 1.52 |
