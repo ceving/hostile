@@ -1,11 +1,11 @@
-{"rank":1,"country":"China (CN)","attacks":144928,"percent":23.41}
+{"rank":1,"country":"China (CN)","attacks":145064,"percent":23.43}
 {"rank":2,"country":"United States of America (US)","attacks":105195,"percent":16.99}
-{"rank":3,"country":"Brazil (BR)","attacks":51893,"percent":8.38}
+{"rank":3,"country":"Brazil (BR)","attacks":51895,"percent":8.38}
 {"rank":4,"country":"Singapore (SG)","attacks":43764,"percent":7.07}
 {"rank":5,"country":"Germany (DE)","attacks":36226,"percent":5.85}
 {"rank":6,"country":"Romania (RO)","attacks":27718,"percent":4.48}
 {"rank":7,"country":"Hong Kong (HK)","attacks":21606,"percent":3.49}
-{"rank":8,"country":"Viet Nam (VN)","attacks":16500,"percent":2.67}
+{"rank":8,"country":"Viet Nam (VN)","attacks":16500,"percent":2.66}
 {"rank":9,"country":"Indonesia (ID)","attacks":14328,"percent":2.31}
 {"rank":10,"country":"Netherlands (NL)","attacks":11349,"percent":1.83}
 {"rank":11,"country":"Seychelles (SC)","attacks":11328,"percent":1.83}
@@ -16,5 +16,5 @@
 {"rank":16,"country":"United Kingdom of Great Britain and Northern Ireland (GB)","attacks":8897,"percent":1.44}
 {"rank":17,"country":"Japan (JP)","attacks":6686,"percent":1.08}
 {"rank":18,"country":"Taiwan (TW)","attacks":6623,"percent":1.07}
-{"rank":19,"country":"Bulgaria (BG)","attacks":5952,"percent":0.96}
-{"rank":20,"country":"France (FR)","attacks":5938,"percent":0.96}
+{"rank":19,"country":"France (FR)","attacks":5961,"percent":0.96}
+{"rank":20,"country":"Bulgaria (BG)","attacks":5952,"percent":0.96}
